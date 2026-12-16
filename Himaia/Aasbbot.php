@@ -7,11 +7,11 @@
 # ------------------------------------------------ 
 ob_start();
 $API_KEY = ""; # توكن البوت
-$buy = "@wwasb"; # معرف المطور
-$sudo = "171043411"; # ايدي المطور
+$buy = "@cv3zw"; # معرف المطور
+$sudo = "1736915282"; # ايدي المطور
 $idBot = "1209589265"; # ايدي البوت 
 $userBot = "asbBeterBOT"; # معرف البوت
-$Dev = array("$sudo","171043411");
+$Dev = array("$sudo");
 # --     Source DevProx     --
 define('API_KEY',$API_KEY);
 echo file_get_contents("https://api.telegram.org/bot" . API_KEY . "/setwebhook?url=" . $_SERVER['SERVER_NAME'] . "" . $_SERVER['SCRIPT_NAME']);
@@ -21,7 +21,7 @@ $url = "https://api.telegram.org/bot".API_KEY."/".$method."?$DevProx";
 $DevProx = file_get_contents($url);
 return json_decode($DevProx);}
 # --     Source DevProx     --
-$channel = "asbv_fk3";
+$channel = "@LaaEooo";
 $token = API_KEY;
 # --     Source DevProx     --
 $update = json_decode(file_get_contents('php://input'));
